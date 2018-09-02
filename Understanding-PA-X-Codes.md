@@ -1,4 +1,8 @@
-<em>Codes below are excerpts relevant to the Visualizing Peace project. For the complete PA-X Codebook please visit www.peaceagreements.org</em>
+The Peace Agreements Database (PA-X) assigns codes to each peace agreement based on the places, conflicts, and topics that the agreement addresses.  Certain codes have numerical values that indicate the level of detail at which an agreement addresses that code.  
+
+Codes listed below are excerpts from the PA-X Codebook that are relevant to the Visualizing Peace project.
+
+<em>For the complete PA-X Codebook please visit www.peaceagreements.org</em>
 
 ***
 
