@@ -1,4 +1,4 @@
-<em>Codes below are relevant to the Visualizing Peace project. For the complete PA-X Codebook please visit www.peaceagreements.org</em>
+<em>Codes below are excerpts relevant to the Visualizing Peace project. For the complete PA-X Codebook please visit www.peaceagreements.org</em>
 
 ***
 
